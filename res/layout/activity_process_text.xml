@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_oled_dialog"
+    android:minWidth="320dp"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <View
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_dot_circle"
+            android:backgroundTint="@color/te_orange" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="-0.01"
+            android:text="Send to Rex"
+            android:textColor="@color/te_bone"
+            android:textSize="17sp" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/et_shared_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_search_pill"
+        android:fontFamily="sans-serif"
+        android:maxLines="4"
+        android:minLines="2"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="10dp"
+        android:textColor="@color/te_bone"
+        android:textColorHint="@color/te_gray_dim"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/tv_picker_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="sans-serif"
+        android:text="Loading active sessions…"
+        android:textColor="@color/te_gray"
+        android:textSize="12sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_terminal_well"
+        android:padding="6dp">
+
+        <LinearLayout
+            android:id="@+id/picker_sessions_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_spawn_omp"
+            style="@style/Te.Keycap.Primary"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="+ OMP"
+            android:textSize="12.5sp" />
+
+        <Button
+            android:id="@+id/btn_spawn_claude"
+            style="@style/Te.Keycap"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="+ Claude"
+            android:textSize="12.5sp" />
+
+        <Button
+            android:id="@+id/btn_cancel_picker"
+            style="@style/Te.Keycap"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:paddingHorizontal="14dp"
+            android:text="Cancel"
+            android:textColor="@color/te_gray"
+            android:textSize="12.5sp" />
+    </LinearLayout>
+
+</LinearLayout>

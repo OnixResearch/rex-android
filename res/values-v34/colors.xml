@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- API 34+ (Android 14/15/16 Pixel 9 Pro Fold): Lock to Neutral OP-XY Monochrome Surfaces -->
+    <!-- Prevents Material You dynamic wallpaper tinting from introducing brown or blue-slate mud -->
+    <color name="m3_surface">@color/te_carbon</color>
+    <color name="m3_surface_container_lowest">@color/te_well</color>
+    <color name="m3_surface_container_low">#FF0B0B0B</color>
+    <color name="m3_surface_container">@color/te_deck</color>
+    <color name="m3_surface_container_high">@color/te_keycap</color>
+    <color name="m3_surface_container_highest">@color/te_keycap_raised</color>
+    <color name="m3_on_surface">@color/te_bone</color>
+    <color name="m3_on_surface_variant">@color/te_gray</color>
+    <color name="m3_primary">@color/te_orange</color>
+    <color name="m3_on_primary">@color/te_carbon</color>
+    <color name="m3_primary_container">@color/te_orange_dim</color>
+    <color name="m3_on_primary_container">#FFFFD4C2</color>
+    <color name="m3_secondary_container">@color/te_keycap</color>
+    <color name="m3_on_secondary_container">@color/te_bone</color>
+    <color name="m3_tertiary">@color/te_cyan</color>
+    <color name="m3_outline">@color/te_border_active</color>
+    <color name="m3_outline_variant">@color/te_hairline</color>
+    <color name="m3_error">@color/te_red</color>
+    <color name="m3_error_container">@color/te_red_dim</color>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Pure OLED Black Canvas -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M0,0 H64 V64 H0 Z" />
+    <!-- Centered Matte OP-1 / OP-XY Circular Encoder Button -->
+    <path
+        android:fillColor="#FF1A1A1A"
+        android:strokeColor="#FF333333"
+        android:strokeWidth="1.5"
+        android:pathData="M32,11 A21,21 0 1,0 32,53 A21,21 0 1,0 32,11 Z" />
+    <!-- Single TE Vermilion Orange Index Dot at 12 o'clock -->
+    <path
+        android:fillColor="#FFFF4500"
+        android:pathData="M32,15.5 A3.2,3.2 0 1,0 32,21.9 A3.2,3.2 0 1,0 32,15.5 Z" />
+</vector>

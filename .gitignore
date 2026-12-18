@@ -1,0 +1,8 @@
+result
+result-*
+work/
+out/
+*.apk
+*.idsig
+*.keystore
+.DS_Store

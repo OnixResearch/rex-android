@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_oled_dialog"
+    android:minWidth="320dp"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <!-- Calm OP-XY Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <View
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_dot_circle"
+            android:backgroundTint="@color/te_orange" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="-0.01"
+            android:text="Rex"
+            android:textColor="@color/te_bone"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/tv_assist_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_host_tag"
+            android:fontFamily="sans-serif-medium"
+            android:paddingHorizontal="9dp"
+            android:paddingVertical="3dp"
+            android:text="Ready"
+            android:textColor="@color/te_mint"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_assist_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif"
+        android:text="Tap or hold to speak a command"
+        android:textColor="@color/te_gray"
+        android:textSize="12.5sp" />
+
+    <Button
+        android:id="@+id/btn_mic"
+        style="@style/Te.Keycap.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="12dp"
+        android:text="Speak command"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/et_command"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_search_pill"
+            android:fontFamily="sans-serif"
+            android:hint="approve, tell &lt;session&gt;…, spawn…"
+            android:imeOptions="actionSend"
+            android:inputType="text"
+            android:paddingHorizontal="14dp"
+            android:singleLine="true"
+            android:textColor="@color/te_bone"
+            android:textColorHint="@color/te_gray_dim"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btn_send_cmd"
+            style="@style/Te.Keycap"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:background="@drawable/bg_pill_approve"
+            android:minWidth="64dp"
+            android:paddingHorizontal="14dp"
+            android:text="Send"
+            android:textColor="@color/te_mint"
+            android:textSize="12.5sp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="12dp"
+        android:background="@color/te_hairline" />
+
+    <!-- 2x3 Low-Profile OP-XY Macro Keys -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/chip_approve_top"
+            style="@style/Te.Keycap"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="Approve"
+            android:textColor="@color/te_mint"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/chip_next_blocked"
+            style="@style/Te.Keycap"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="Next blocked"
+            android:textColor="@color/te_ochre"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/chip_beam_desk"
+            style="@style/Te.Keycap"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:text="Beam"
+            android:textColor="@color/te_bone"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/chip_pull_clip"
+            style="@style/Te.Keycap"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="Pull clip"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/chip_push_clip"
+            style="@style/Te.Keycap"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="Push clip"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/chip_disown_desk"
+            style="@style/Te.Keycap"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:text="Disown"
+            android:textColor="@color/te_gray"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ====================================================================== -->
+    <!-- Teenage Engineering OP-XY / EP-133 Matte Black Industrial Tokens       -->
+    <!-- True neutral monochrome (pure R=G=B) + ONE signature Vermilion accent  -->
+    <!-- ====================================================================== -->
+
+    <!-- Pitch OLED Black & Neutral Anodized Graphite Surfaces -->
+    <color name="te_carbon">#FF000000</color>
+    <color name="te_well">#FF000000</color>
+    <color name="te_deck">#FF0F0F0F</color>
+    <color name="te_keycap">#FF181818</color>
+    <color name="te_keycap_raised">#FF222222</color>
+    <color name="te_keycap_bevel">#FF2E2E2E</color>
+
+    <!-- Quiet Precision Hairlines -->
+    <color name="te_hairline">#FF242424</color>
+    <color name="te_border_active">#FF3A3A3A</color>
+
+    <!-- Signature TE Vermilion Orange Accent -->
+    <color name="te_orange">#FFFF4500</color>
+    <color name="te_orange_dim">#FF261108</color>
+    <color name="te_orange_soft">#22FF4500</color>
+
+    <!-- Restrained Hardware Status LEDs -->
+    <color name="te_ochre">#FFE5A93C</color>
+    <color name="te_ochre_dim">#FF221A0B</color>
+    <color name="te_ochre_soft">#22E5A93C</color>
+    <color name="te_cyan">#FF7890A8</color>
+    <color name="te_cyan_dim">#FF141B22</color>
+    <color name="te_cyan_soft">#227890A8</color>
+    <color name="te_mint">#FF2EBD6E</color>
+    <color name="te_mint_dim">#FF0E2116</color>
+    <color name="te_mint_soft">#222EBD6E</color>
+    <color name="te_red">#FFE53935</color>
+    <color name="te_red_dim">#FF261010</color>
+    <color name="te_red_soft">#22E53935</color>
+
+    <!-- Crisp Warm Chalk Typography Inks -->
+    <color name="te_bone">#FFF2F1ED</color>
+    <color name="te_gray">#FF8A8A88</color>
+    <color name="te_gray_dim">#FF555553</color>
+
+    <!-- Subtle OP-1 4-Encoder Host Accents -->
+    <color name="te_host_desktop">#FFFF4500</color>
+    <color name="te_host_node3">#FF7890A8</color>
+    <color name="te_host_node1">#FF2EBD6E</color>
+    <color name="te_host_node2">#FFE5A93C</color>
+    <color name="te_host_air">#FFA8A8A4</color>
+    <color name="te_host_vm">#FF8E8E93</color>
+
+    <!-- Named Hardware Surface Aliases -->
+    <color name="bg_oled">@color/te_carbon</color>
+    <color name="bg_card">@color/te_deck</color>
+
+    <!-- ====================================================================== -->
+    <!-- Legacy M3 Token Compatibility Layer (Mapped to Neutral OP-XY Surfaces) -->
+    <!-- ====================================================================== -->
+    <color name="m3_surface">@color/te_carbon</color>
+    <color name="m3_surface_container_lowest">@color/te_well</color>
+    <color name="m3_surface_container_low">#FF0B0B0B</color>
+    <color name="m3_surface_container">@color/te_deck</color>
+    <color name="m3_surface_container_high">@color/te_keycap</color>
+    <color name="m3_surface_container_highest">@color/te_keycap_raised</color>
+    <color name="m3_on_surface">@color/te_bone</color>
+    <color name="m3_on_surface_variant">@color/te_gray</color>
+    <color name="m3_primary">@color/te_orange</color>
+    <color name="m3_on_primary">@color/te_carbon</color>
+    <color name="m3_primary_container">@color/te_orange_dim</color>
+    <color name="m3_on_primary_container">#FFFFD4C2</color>
+    <color name="m3_secondary_container">@color/te_keycap</color>
+    <color name="m3_on_secondary_container">@color/te_bone</color>
+    <color name="m3_tertiary">@color/te_cyan</color>
+    <color name="m3_outline">@color/te_border_active</color>
+    <color name="m3_outline_variant">@color/te_hairline</color>
+    <color name="m3_error">@color/te_red</color>
+    <color name="m3_error_container">@color/te_red_dim</color>
+
+    <!-- App Semantic Aliases (Preserved for 100% Java / XML compatibility) -->
+    <color name="oled_black">@color/te_carbon</color>
+    <color name="oled_surface">@color/m3_surface_container_low</color>
+    <color name="oled_elevated">@color/te_keycap</color>
+    <color name="oled_border">@color/te_hairline</color>
+    <color name="oled_hairline">@color/te_hairline</color>
+    <color name="text_primary">@color/te_bone</color>
+    <color name="text_secondary">@color/te_gray</color>
+    <color name="text_muted">@color/te_gray_dim</color>
+    <color name="accent_blue">@color/te_orange</color>
+    <color name="accent_blue_bg">@color/te_orange_dim</color>
+    <color name="accent_blue_soft">@color/te_orange_soft</color>
+    <color name="status_ok">@color/te_mint</color>
+    <color name="status_ok_soft">@color/te_mint_soft</color>
+    <color name="status_blocked">@color/te_ochre</color>
+    <color name="status_blocked_soft">@color/te_ochre_soft</color>
+    <color name="status_error">@color/te_red</color>
+    <color name="status_error_soft">@color/te_red_soft</color>
+    <color name="status_idle">@color/te_gray_dim</color>
+    <color name="dock_glass">@color/te_deck</color>
+    <color name="dock_border">@color/te_hairline</color>
+    <color name="ripple_light">#24F2F1ED</color>
+    <color name="dialog_scrim">#CC000000</color>
+</resources>
